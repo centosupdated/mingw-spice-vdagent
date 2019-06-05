@@ -77,7 +77,7 @@ BuildRequires:  automake
 BuildRequires:  autoconf-archive
 
 BuildArch:      noarch
-ExclusiveArch:  %{ix86} x86_64
+ExclusiveArch:  %{ix86} x86_64 %{arm}
 
 %package -n mingw32-spice-vdagent
 Summary:        MinGW Windows SPICE guest agent
